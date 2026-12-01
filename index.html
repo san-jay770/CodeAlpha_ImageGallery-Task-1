@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b14">
+    <title>Image Gallery | CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <nav class="navbar">
+            <a href="#" class="logo">CodeAlpha<span>.</span></a>
+            <span class="nav-label">CREATIVE COLLECTION</span>
+        </nav>
+
+        <div class="hero-content">
+            <span class="eyebrow">A CURATED VISUAL EXPERIENCE</span>
+            <h1>Explore the <span>Beautiful.</span></h1>
+            <p>Discover moments, places and stories through photography.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="gallery-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">THE COLLECTION</span>
+                    <h2>Visual Stories</h2>
+                </div>
+                <p class="image-count" id="imageCount">09 PHOTOGRAPHS</p>
+            </div>
+
+            <div class="filters" id="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="mountains">Mountains</button>
+                <button class="filter-btn" data-filter="ocean">Ocean</button>
+                <button class="filter-btn" data-filter="architecture">Architecture</button>
+            </div>
+
+            <div class="gallery" id="gallery"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Designed with creativity <span>©</span> 2026 CodeAlpha Project</p>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="close-btn" id="closeBtn" aria-label="Close preview">&times;</button>
+
+        <button class="nav-btn prev-btn" id="prevBtn" aria-label="Previous image">
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+            <img src="" alt="Image preview" id="lightboxImage">
+            <div class="lightbox-info">
+                <h3 id="imageTitle">Image Title</h3>
+                <span id="imagePosition">01 / 09</span>
+            </div>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn" aria-label="Next image">
+            &#10095;
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
